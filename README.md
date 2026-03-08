@@ -1,0 +1,1 @@
+# equaliteral-isosceles-scalene-triangle
